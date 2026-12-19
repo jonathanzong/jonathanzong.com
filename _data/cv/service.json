@@ -8,13 +8,13 @@
   "conference": [
     {
       "year": "2026",
-      "activities": ["Inclusivity Co-Chair, IEEE VIS", "Program Committee, ACM ASSETS"]
+      "activities": ["Inclusivity Co-Chair, IEEE VIS", "Program Committee, ACM ASSETS", "Program Committee, Information+"]
     }
   ],
   "peer_reviewing": [
     {
       "year": "2026",
-      "venues": ["IEEE VIS", "ACM ASSETS"]
+      "venues": ["IEEE VIS", "ACM ASSETS", "IEEE TVCG", "ACM CHI", "Information+"]
     },
     {
       "year": "2025",
